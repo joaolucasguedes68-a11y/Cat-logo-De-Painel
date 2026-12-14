@@ -1,0 +1,211 @@
+
+--[[
+====================================================
+       CATALOGO COMPLETO - ADVANCED HUB
+       Documentacao de ideias para Roblox / Delta
+====================================================
+]]
+
+local Catalogo = {
+
+    Hub = {
+        "Advanced Hub",
+        "Universal Hub",
+        "Neon Hub",
+        "Floating Hub",
+        "Compact Hub",
+        "Premium Hub",
+        "Ultimate Hub",
+        "Infinity Hub",
+        "Multi-Page Hub",
+        "Custom Hub"
+    },
+
+    Formatos = {
+        "Quadrado",
+        "Cantos arredondados",
+        "Pílula",
+        "Hexagonal",
+        "Poligonal",
+        "Glassmorphism"
+    },
+
+    Propriedades = {
+        "Corner Radius",
+        "Border Thickness",
+        "Border Color",
+        "Background Transparency",
+        "Shadow",
+        "Gradient",
+        "Stroke",
+        "UI Scale",
+        "Aspect Ratio",
+        "Padding"
+    },
+
+    Movimentacao = {
+        "Speed",
+        "Jump Boost",
+        "Infinite Jump",
+        "Fly",
+        "Noclip",
+        "Teleport",
+        "Click Teleport",
+        "Bunny Hop",
+        "Air Walk",
+        "Float",
+        "Sprint",
+        "Dash",
+        "Slide",
+        "Crouch"
+    },
+
+    Visual = {
+        "Player ESP",
+        "Box ESP",
+        "Name ESP",
+        "Distance ESP",
+        "Health ESP",
+        "Tracer ESP",
+        "Skeleton ESP",
+        "Item ESP",
+        "NPC ESP",
+        "Base ESP",
+        "Highlight ESP"
+    },
+
+    Automacao = {
+        "Auto Collect",
+        "Auto Farm",
+        "Auto Sell",
+        "Auto Buy",
+        "Auto Upgrade",
+        "Auto Rebirth",
+        "Auto Equip",
+        "Auto Quest",
+        "Auto Open",
+        "Auto Pickup"
+    },
+
+    Personagem = {
+        "Animation Changer",
+        "Avatar Customizer",
+        "Custom Walk",
+        "Custom Idle",
+        "Custom Jump",
+        "Ragdoll Effects",
+        "Camera Lock",
+        "Character Customizer"
+    },
+
+    Camera = {
+        "FOV Changer",
+        "Free Camera",
+        "Zoom Unlock",
+        "Camera Controller",
+        "Custom Crosshair"
+    },
+
+    Ambiente = {
+        "Fullbright",
+        "No Fog",
+        "Night Mode",
+        "Day Mode",
+        "Graphics Optimizer",
+        "FPS Booster"
+    },
+
+    Outros = {
+        "Anti-AFK",
+        "Server Hop",
+        "Rejoin",
+        "Server Info",
+        "Player List",
+        "Spectate",
+        "FPS Counter",
+        "Ping Display",
+        "Coordinates Display",
+        "Save Position",
+        "Load Position",
+        "Sound Manager"
+    },
+
+    ComponentesGUI = {
+        "Sidebar",
+        "Toggle",
+        "Slider",
+        "Dropdown",
+        "Search Box",
+        "Notification System",
+        "Normal Buttons",
+        "Icon Buttons",
+        "Expandable Buttons",
+        "Information Cards",
+        "Category Separators",
+        "Text Inputs",
+        "Color Pickers",
+        "Confirmation Boxes",
+        "Context Menus",
+        "Loading Indicators",
+        "Progress Bars",
+        "Horizontal Tabs",
+        "Vertical Tabs",
+        "Secondary Windows",
+        "Minimize Button",
+        "Close Button",
+        "Resize Button"
+    },
+
+    Personalizacao = {
+        "Theme Changer",
+        "Custom Colors",
+        "UI Scale",
+        "Transparency",
+        "Animation Settings",
+        "Keybind System",
+        "Config Manager",
+        "Profile System",
+        "Search System",
+        "Layout Editor"
+    },
+
+    Animacoes = {
+        "Fade In",
+        "Fade Out",
+        "Slide In",
+        "Slide Out",
+        "Scale Animation",
+        "Hover Effect",
+        "Button Ripple",
+        "Glow Effect",
+        "Pulse Effect",
+        "Rotation Animation",
+        "Loading Animation",
+        "Tab Transition"
+    },
+
+    Android = {
+        "Touch Support",
+        "Large Buttons",
+        "Draggable Windows",
+        "Responsive Layout",
+        "Screen Adaptation",
+        "Vertical Scrolling",
+        "Horizontal Scrolling",
+        "Memory Optimization",
+        "Animation Optimization",
+        "Mobile Navigation"
+    }
+}
+
+-- Exibicao do catalogo no console
+
+for categoria, funcoes in pairs(Catalogo) do
+    print("\n========== " .. categoria .. " ==========")
+
+    for indice, nome in ipairs(funcoes) do
+        print(indice .. ". " .. nome)
+    end
+end
+
+return Catalogo
